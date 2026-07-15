@@ -1,0 +1,66 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #fdf5ee;
+    color: #1a1a1a;
+}
+
+.skills-section {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.skills-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.intro {
+    font-size: 1rem;
+    max-width: 700px;
+    margin: 0 auto 40px;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 30px;
+    flex-wrap: wrap;
+}
+
+.skills-box {
+    background: white;
+    border-radius: 10px;
+    padding: 30px 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    width: 300px;
+}
+
+.skills-box h3 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.skill-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.skill-items span {
+    border: 1px solid #bdbdbd;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: white;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.skill-items span:hover {
+    background-color: #f0f0f0;
+    cursor: default;
+}

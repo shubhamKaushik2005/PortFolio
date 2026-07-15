@@ -1,0 +1,70 @@
+ 
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+  }
+  
+  .experience-section {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+  
+  .experience-section h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    border-bottom: 3px solid #000;
+    display: inline-block;
+  }
+  
+  .intro {
+    margin: 1rem 0 2rem;
+    text-align: justify;
+  }
+  
+  .experience-card {
+    display: flex;
+    background: white;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  }
+  
+  .experience-card img {
+    width: 120px;
+    height: auto;
+    margin-right: 1rem;
+    object-fit: contain;
+  }
+  
+  .card-content h3 {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+  }
+  
+  .card-content p {
+    margin: 0.3rem 0;
+  }
+  
+  .card-content a {
+    color: #3f51b5;
+    text-decoration: none;
+    margin-right: 0.5rem;
+  }
+  

@@ -1,0 +1,81 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  body {
+    background-color: #f9f9f9;
+    color: #1a1a1a;
+  }
+  
+  
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 2rem;
+    gap: 2rem;
+    justify-content: center;
+  }
+  
+  .screenshot img {
+    max-width: 500px;
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+  
+  .project-info {
+    max-width: 600px;
+  }
+  
+  .project-info h1 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+  }
+  
+  .project-info h2 {
+    margin-top: 1.5rem;
+    font-size: 1.4rem;
+    color: #333;
+  }
+  
+  .project-info p {
+    margin-top: 1rem;
+    line-height: 1.6;
+  }
+  
+  .project-info ul {
+    margin-top: 0.5rem;
+    margin-left: 1rem;
+    list-style-type: disc;
+  }
+  .screenshot {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 80px;
+  }
+  
+  .main-img {
+    width: 80%;
+    max-width: 900px;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+  }
+  
+  .thumbnails img {
+    width: 100px;
+    margin: 0 10px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: transform 0.2s ease;
+  }
+  
+  .thumbnails img:hover {
+    transform: scale(1.05);
+    border: 2px solid #333;
+  }
+  
+  
