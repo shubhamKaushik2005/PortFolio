@@ -14,34 +14,19 @@ function Resume() {
           <p><strong>Phone:</strong> +91 9255092100</p>
           <p><strong>Email:</strong> shubhamsharma1h@example.com</p>
           <p><strong>Location:</strong> India</p>
-          <p><strong>LinkedIn:</strong> www.linkedin.com/in/shubham-sharma-017536408</p>
+          <p><a href="https://www.linkedin.com/in/shubham-sharma-017536408" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
         </div>
       </section>
 
       <section className="resume-summary">
-        <h2>Professional Summary</h2>
+        <h2>Summary</h2>
         <p>
-          Results-driven full stack developer with hands-on experience building responsive web applications using React,
-          Node.js, Express, and MongoDB. Skilled in designing user-friendly interfaces, implementing server-side logic,
-          and delivering polished digital products that solve real business needs.
+          Full Stack Web Developer skilled in the MERN stack (MongoDB, Express.js, React, Node.js), with hands-on experience building and shipping complete web applications from database schema to responsive UI. Completed an intensive full stack development program and independently built three production-style projects covering authentication, e-commerce logic, and full-stack architecture. Looking to bring this practical, project-driven foundation to a growing development team.
         </p>
       </section>
 
       <div className="resume-grid">
         <section className="resume-main">
-          <div className="resume-section">
-            <h2>Experience</h2>
-
-            <article className="resume-item">
-              <h3>Frontend Developer</h3>
-              <p className="item-meta">Independent Projects · 2023 - 2024</p>
-              <ul>
-                <li>Implemented interactive UI components and dark/light mode support using React and Tailwind CSS.</li>
-                <li>Created polished landing pages, portfolios, and dashboards with strong visual hierarchy and responsive layouts.</li>
-                <li>Collaborated with stakeholders to translate product requirements into functional front-end features.</li>
-              </ul>
-            </article>
-          </div>
 
           <div className="resume-section">
             <h2>Projects</h2>
@@ -73,15 +58,6 @@ function Resume() {
               <h3>Tools</h3>
               <p>Git, GitHub, VS Code, Postman, REST APIs</p>
             </div>
-          </section>
-
-          <section className="resume-section">
-            <h2>Highlights</h2>
-            <ul className="highlights-list">
-              <li>Responsive web apps with clean UI and UX best practices.</li>
-              <li>End-to-end project development from design to deployment.</li>
-              <li>Fast learning curve for new libraries and frameworks.</li>
-            </ul>
           </section>
         </aside>
       </div>
